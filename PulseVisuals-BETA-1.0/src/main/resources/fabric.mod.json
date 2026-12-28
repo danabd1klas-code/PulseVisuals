@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsevisuals",
+  "version": "${version}",
+  "name": "PulseVisuals",
+  "description": "A small client-side visual menu beta for Minecraft.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pulsevisuals.PulseVisuals"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
